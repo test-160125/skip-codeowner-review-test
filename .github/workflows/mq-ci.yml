@@ -1,0 +1,11 @@
+name: MQ CI
+on:
+  merge_group:
+    types: [checks_requested]
+jobs:
+  mq-ci:
+    name: mq-ci
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pass MQ check
+        run: echo "mq-ci passed"
